@@ -1,4 +1,4 @@
-
+````markdown
 <!-- ========================================= -->
 <!--              PRATIK HADWALE               -->
 <!-- ========================================= -->
@@ -9,7 +9,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Aspiring+Data+Engineer;Big+Data+Analytics+Enthusiast;Building+Real-World+Data+Solutions;Exploring+Real-Time+Data+Processing;Turning+Data+Into+Insights"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Aspiring+Data+Engineer;Building+Real-World+Data+Solutions;Exploring+Real-Time+Data+Processing;Big+Data+Analytics+Enthusiast;Turning+Data+Into+Insights"/>
 
 <br/><br/>
 
@@ -23,7 +23,23 @@
 <img src="https://img.shields.io/badge/EMAIL-Contact_Me-DC2626?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
+<br/><br/>
+
 </div>
+
+---
+
+## 📌 Quick Navigation
+
+- [About Me](#-about-me)
+- [Technology Stack](#️-technology-stack)
+- [Engineering Focus](#-engineering-focus)
+- [Featured Projects](#-featured-projects)
+- [Architecture](#️-data-engineering-architecture)
+- [Education](#-education)
+- [Currently Learning](#-currently-learning)
+- [Achievements](#-achievements)
+- [Connect](#-lets-connect)
 
 ---
 
@@ -33,14 +49,14 @@ Hello! I'm **Pratik Hadwale**, a Computer Engineering graduate with Honours in A
 
 My primary career interest is **Data Engineering**, with an additional focus on Machine Learning and Artificial Intelligence.
 
-I enjoy working with data, developing processing pipelines, exploring distributed computing, and building practical solutions to real-world problems.
+I am interested in building scalable data pipelines, processing structured and unstructured data, exploring distributed computing, and developing practical solutions to real-world business problems.
 
 - 🎓 Computer Engineering graduate with Honours in AI & ML.
 - 📊 Currently pursuing PGCP-BDA at C-DAC Kharghar.
 - 🚀 Aspiring Data Engineer.
 - 🤖 Interested in Machine Learning and AI applications.
 - ⚡ Exploring real-time data processing and distributed systems.
-- 🎯 Focused on continuous learning and problem-solving.
+- 🎯 Focused on building practical, industry-oriented projects.
 
 ---
 
@@ -63,6 +79,7 @@ I enjoy working with data, developing processing pipelines, exploring distribute
 <img src="https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black"/>
 <img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white"/>
 <img src="https://img.shields.io/badge/Delta_Lake-00A1E0?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white"/>
 </p>
 
 ### AI, Machine Learning & Analytics
@@ -83,6 +100,23 @@ I enjoy working with data, developing processing pipelines, exploring distribute
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </p>
+
+---
+
+## 🏗️ Engineering Focus
+
+My primary areas of interest within Data Engineering and Analytics:
+
+| Area | Focus |
+|---|---|
+| Data Ingestion | Batch and real-time data ingestion |
+| Data Processing | Apache Spark and PySpark |
+| Stream Processing | Apache Kafka and Structured Streaming |
+| Data Storage | Delta Lake and database systems |
+| Workflow Orchestration | Apache Airflow |
+| Data Analytics | SQL, Python and statistical analysis |
+| Machine Learning | Predictive modelling and model evaluation |
+| Cloud Platforms | AWS and Databricks |
 
 ---
 
@@ -142,57 +176,59 @@ A data engineering platform focused on renewable energy data processing, streami
 
 ## 🏗️ Data Engineering Architecture
 
-An overview of a typical streaming data workflow using the technologies I explore.
+An overview of a typical data engineering workflow using the technologies I explore.
 
 ```mermaid
 flowchart TD
     A["Data Sources"] --> B["Data Ingestion"]
     B --> C["Apache Kafka"]
     C --> D["PySpark Processing"]
-    D --> E["Delta Lake"]
-    E --> F["Analytics"]
-    E --> G["Machine Learning"]
-    F --> H["Business Insights"]
-    G --> H
-    I["Apache Airflow"] -. "Orchestration" .-> B
-    I -. "Orchestration" .-> D
-```
+    D --> E["Data Quality Checks"]
+    E --> F["Delta Lake"]
+    F --> G["Analytics & Reporting"]
+    F --> H["Machine Learning"]
+    G --> I["Business Insights"]
+    H --> I
+    J["Apache Airflow"] -. "Orchestration" .-> B
+    J -. "Orchestration" .-> D
+    J -. "Orchestration" .-> E
+````
 
 ---
 
 ## 🎓 Education
 
-| Qualification | Institution | Result |
-|---|---|---:|
-| PGCP – Big Data Analytics | C-DAC Kharghar | Pursuing |
-| BE – Computer Engineering | Pillai HOC College of Engineering and Technology | 69% |
-| HSC | CKT Junior College, New Panvel | 65% |
-| SSC | CKT School, New Panvel | 86.40% |
+| Qualification             | Institution                                      |   Result |
+| ------------------------- | ------------------------------------------------ | -------: |
+| PGCP – Big Data Analytics | C-DAC Kharghar                                   | Pursuing |
+| BE – Computer Engineering | Pillai HOC College of Engineering and Technology |      69% |
+| HSC                       | CKT Junior College, New Panvel                   |      65% |
+| SSC                       | CKT School, New Panvel                           |   86.40% |
 
 ---
 
-## 📚 Currently Learning & Exploring
+## 📚 Currently Learning
 
-| Area | Learning Focus |
-|---|---|
-| SQL | Advanced queries and problem-solving |
-| Python | Data Engineering applications |
-| Apache Kafka | Real-time data streaming |
-| PySpark | Distributed data processing |
-| Databricks | Big Data platforms |
-| Machine Learning | Practical ML applications |
-| Data Engineering | Scalable pipeline development |
+| Area             | Learning Focus                       |
+| ---------------- | ------------------------------------ |
+| SQL              | Advanced queries and problem-solving |
+| Python           | Data Engineering applications        |
+| Apache Kafka     | Real-time data streaming             |
+| PySpark          | Distributed data processing          |
+| Databricks       | Big Data platforms                   |
+| Machine Learning | Practical ML applications            |
+| Data Engineering | Scalable pipeline development        |
 
 ---
 
 ## 🏆 Achievements
 
-<div align="center">
+\<div align="center">
 
-<img src="https://img.shields.io/badge/4th_POSITION-C--DAC_Leaderboard-D97706?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/TECH_EXPO-2025_%26_2026-2563EB?style=for-the-badge"/>
+\<img src="[https://img.shields.io/badge/4th_POSITION-C--DAC_Leaderboard-D97706?style=for-the-badge](https://img.shields.io/badge/4th_POSITION-C--DAC_Leaderboard-D97706?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/TECH_EXPO-2025\_%26_2026-2563EB?style=for-the-badge](https://img.shields.io/badge/TECH_EXPO-2025_%26_2026-2563EB?style=for-the-badge)"/>
 
-</div>
+\</div>
 
 - Secured **4th position** in the combined October–November C-DAC leaderboard challenge.
 - Participated in Tech Expo 2025 and 2026.
@@ -200,54 +236,59 @@ flowchart TD
 
 ---
 
-## 📊 GitHub Analytics
+## 💡 What I Value
 
-<div align="center">
+- Building solutions for real-world problems.
+- Writing understandable and maintainable code.
+- Designing reliable and scalable data pipelines.
+- Learning through practical implementation.
+- Continuously improving technical and problem-solving skills.
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=PratikHadwale91&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+---
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PratikHadwale91&layout=compact&theme=tokyonight&hide_border=true"/>
+## 💻 Explore My GitHub
 
-<br/><br/>
+\<div align="center">
 
-<img width="85%" src="https://streak-stats.demolab.com?user=PratikHadwale91&theme=tokyonight&hide_border=true"/>
+\<a href="[https://github.com/PratikHadwale91?tab=repositories](https://github.com/PratikHadwale91?tab=repositories)">
+\<img src="[https://img.shields.io/badge/EXPLORE_REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE_REPOSITORIES-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
 
-<br/><br/>
+\<a href="[https://github.com/PratikHadwale91](https://github.com/PratikHadwale91)">
+\<img src="[https://img.shields.io/badge/GITHUB_PROFILE-View_My_Work-0891B2?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB_PROFILE-View_My_Work-0891B2?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=PratikHadwale91&theme=tokyo-night&hide_border=true&area=true"/>
+\<br/>\<br/>
 
-</div>
+Explore my repositories to see my projects, experiments, and learning journey in Data Engineering, Big Data, and AI/ML.
+
+\</div>
 
 ---
 
 ## 🤝 Let's Connect
 
-<div align="center">
+\<div align="center">
 
 **Interested in Data Engineering, Big Data, AI/ML, and building real-world solutions? Let's connect!**
 
-<br/>
+\<br/>
 
-<a href="https://pratik414.vercel.app/">
-<img src="https://img.shields.io/badge/PORTFOLIO-Explore_My_Work-0891B2?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
+\<a href="[https://pratik414.vercel.app/](https://pratik414.vercel.app/)"> \<img src="[https://img.shields.io/badge/PORTFOLIO-Explore_My_Work-0891B2?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/PORTFOLIO-Explore_My_Work-0891B2?style=for-the-badge\&logo=vercel\&logoColor=white)"/> \</a>
 
-<a href="https://www.linkedin.com/in/pratik-hadwale-8ab870373/">
-<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+\<a href="[https://www.linkedin.com/in/pratik-hadwale-8ab870373/](https://www.linkedin.com/in/pratik-hadwale-8ab870373/)"> \<img src="[https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
 
-<a href="mailto:pratikhadwale9791@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-Say_Hello-DC2626?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+\<a href="mailto\:pratikhadwale9791\@gmail.com"> \<img src="[https://img.shields.io/badge/EMAIL-Say_Hello-DC2626?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-Say_Hello-DC2626?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
 
-<br/><br/>
+\<br/>\<br/>
 
 📍 India
 
 ### "Think in Data. Build with Technology. Create Real Impact."
 
-<br/>
+\<br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,40:164E63,100:0891B2&height=120&section=footer"/>
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,40:164E63,100:0891B2&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,40:164E63,100:0891B2\&height=120\&section=footer)"/>
 
-</div>
+\</div>
+\`\`\`
